@@ -1,12 +1,12 @@
 {
   "name": "turf-booking-server",
   "version": "1.0.0",
-  "description": "TurfZone — Express + PostgreSQL (Prisma) + JWT + Stripe backend for Turf & Court Booking",
+  "description": "TurfZone \u2014 Express + PostgreSQL (Prisma) + JWT + Stripe backend for Turf & Court Booking",
   "main": "src/index.js",
   "type": "module",
   "scripts": {
-    "dev": "node --watch src/index.js",
-    "start": "node src/index.js",
+    "dev": "node init && node --watch src/index.js",
+    "start": "node init && node src/index.js",
     "prisma:generate": "prisma generate",
     "prisma:push": "prisma db push",
     "prisma:studio": "prisma studio",

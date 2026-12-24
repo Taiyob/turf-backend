@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment & Secrets (NEVER commit real credentials)
+.env
+.env.*
+!.env.example
+*firebase-adminsdk*.json
+serviceAccount*.json
+*.pem
+*.key
+
+# Deployment & Build artifacts
+.vercel/
+dist/
+build/
+coverage/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
